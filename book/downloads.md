@@ -63,4 +63,4 @@ _Lab entries link to the SDR lab write-ups. Each slide file is named for the les
 | 38 | [Error Correction](_static/slides/Lsn38_ErrorCorrection.pdf) |
 | 39 | [SDR Lab 8 (Capstone)](labs/Lab8) |
 | 40 | [Advanced Topics: OFDM, MIMO, & CDMA](_static/slides/Lsn40_AdvancedTopics.pdf) |
-| 41 | Course review |
+| 41 | [Course review](_static/slides/Lsn41_ECE447_FinalExamReview.pdf) | 
